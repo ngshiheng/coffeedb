@@ -198,7 +198,7 @@ jobs:
                     -H "User-Agent: GitHub-Actions" \
                     --url "$RAILWAY_API_URL" \
                     -d '{
-                      "query": "query deployments { deployments(last: 10, input: { projectId: \"'"$RAILWAY_PROJECT_ID"'\", environmentId: \"'"$RAILWAY_ENVIRONMENT_ID"'\", serviceId: \"'"$RAILWAY_SERVICE_ID"'\" }) { edges { node { id status } } } }",
+                      "query": "query deployments { deployments(first: 10, input: { projectId: \"'"$RAILWAY_PROJECT_ID"'\", environmentId: \"'"$RAILWAY_ENVIRONMENT_ID"'\", serviceId: \"'"$RAILWAY_SERVICE_ID"'\" }) { edges { node { id status } } } }",
                       "operationName": "deployments"
                     }')
                   echo "$RESPONSE"
