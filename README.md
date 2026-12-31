@@ -1,5 +1,9 @@
 # coffeedb
 
+[![Test](https://github.com/ngshiheng/coffeedb/actions/workflows/test.yml/badge.svg)](https://github.com/ngshiheng/coffeedb/actions/workflows/test.yml)
+[![Scrape latest data](https://github.com/ngshiheng/coffeedb/actions/workflows/scrape.yml/badge.svg)](https://github.com/ngshiheng/coffeedb/actions/workflows/scrape.yml)
+[![Backfill historical data](https://github.com/ngshiheng/coffeedb/actions/workflows/backfill.yml/badge.svg)](https://github.com/ngshiheng/coffeedb/actions/workflows/backfill.yml)
+
 coffeedb is a small SQLite-backed scraper for the World's 100 Best Coffee Shops website. It can capture the current live ranking, replay archived list/detail pages from the Wayback Machine, and keep each scrape as a dated snapshot so ranking and detail changes remain queryable over time.
 
 ## How This Works
